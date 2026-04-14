@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x:*)",
+      "Bash(pip install:*)",
+      "Bash(python3 -m py_compile /home/nvidia/JCS/main.py /home/nvidia/JCS/gesture_recognizer.py /home/nvidia/JCS/demo_video.py)",
+      "Bash(python3:*)",
+      "Bash(du -h /home/nvidia/JCS/*)",
+      "Bash(ls:*)",
+      "Bash(killall -9 python3 main.py)",
+      "Bash(curl -s http://localhost:8080)",
+      "Bash(mkdir -p /home/nvidia/.local/lib/python3.10/site-packages/cv2/qt/fonts)",
+      "Read(//usr/share/fonts/truetype/dejavu/**)",
+      "Read(//usr/share/fonts/**)"
+    ]
+  }
+}
